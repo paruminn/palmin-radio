@@ -1,0 +1,232 @@
+{
+  "format": "monoradio/news-1",
+  "date": "2026-12-08",
+  "lang": "ja",
+  "title": "パルミンラジオ 2026-12-08",
+  "opening": [
+    {
+      "say": "おはようございます。2026-12-08のパルミンラジオです。今日は新着ニュースをお届けします。",
+      "show": "パルミンラジオ 2026-12-08",
+      "speaker": "fille"
+    }
+  ],
+  "news": [
+    {
+      "source_id": "N001",
+      "label": "工場のAIエージェントはクラウドに出ない：RockwellとNVIDIAが完全オフ ...",
+      "points": [
+        "工場のAIエージェントはクラウドに出ない：RockwellとNVIDIAが完全オフ ...",
+        "Rockwell Automationは2026年12月3日、NVIDIAとの連携による産業用AIエージェントの実演を発表した。工場のデータや自社のコードを外部のクラウドへ送らず、現場の機器の上でエージェントを動かす構成である。対象はオフィスの文書作業ではなく、製造ラインを制御するプログラムの生成だ。本記事では公式発表の内容を整理する。 何が実演されたのか 中核は3つの組み合わせである。産業用AI ..."
+      ],
+      "details": [
+        "工場のAIエージェントはクラウドに出ない：RockwellとNVIDIAが完全オフ ...",
+        "Rockwell Automationは2026年12月3日、NVIDIAとの連携による産業用AIエージェントの実演を発表した。工場のデータや自社のコードを外部のクラウドへ送らず、現場の機器の上でエージェントを動かす構成である。対象はオフィスの文書作業ではなく、製造ラインを制御するプログラムの生成だ。本記事では公式発表の内容を整理する。 何が実演されたのか 中核は3つの組み合わせである。産業用AI ..."
+      ],
+      "lines": [
+        {
+          "say": "AI・デジタルのニュースです。工場のAIエージェントはクラウドに出ない：RockwellとNVIDIAが完全オフ ...。",
+          "show": "工場のAIエージェントはクラウドに出ない：RockwellとNVIDIAが完全オフ ...",
+          "speaker": "shero"
+        },
+        {
+          "say": "配信元の概要では、Rockwell Automationは2026年12月3日、NVIDIAとの連携による産業用AIエージェントの実演を発表した。工場のデータや自社のコードを外部のクラウドへ送らず、現場の機器の上でエージェントを動かす構成である。対象はオフィスの文書作業ではなく、製造ラインを制御するプログラムの生成だ。本記事では公式発表の内容を整理する。 何が実演されたのか 中核は3つの組み合わせである。産業用AI ...。",
+          "show": "Rockwell Automationは2026年12月3日、NVIDIAとの連携による産業用AIエージェントの実演を発表した。工場のデータや自社のコードを外部のクラウドへ送らず、現場の機器の上でエージェントを動かす構成である。対象はオフィスの文書作業ではなく、製造ラインを制御するプログラムの生成だ。本記事では公式発表の内容を整理する。 何が実演されたのか 中核は3つの組み合わせである。産業用AI ...",
+          "speaker": "leticia"
+        }
+      ],
+      "url": "https://note.com/jidoka_lab_jp/n/n836884878c70",
+      "source": "note",
+      "published": "2026-12-06T14:27+09:00"
+    },
+    {
+      "source_id": "N002",
+      "label": "Generative AI Japanが2027年を見据えた勉強会を開催 AIエージェント時代 ...",
+      "points": [
+        "Generative AI Japanが2027年を見据えた勉強会を開催 AIエージェント時代 ...",
+        "一般社団法人Generative AI Japan（以下、GenAI）は、12月4日、「2027年、生成AIは企業・働き方・社会をどう変えるのか」と題した報道陣向け勉強会（記者レクチャー）を開催した。"
+      ],
+      "details": [
+        "Generative AI Japanが2027年を見据えた勉強会を開催 AIエージェント時代 ...",
+        "一般社団法人Generative AI Japan（以下、GenAI）は、12月4日、「2027年、生成AIは企業・働き方・社会をどう変えるのか」と題した報道陣向け勉強会（記者レクチャー）を開催した。"
+      ],
+      "lines": [
+        {
+          "say": "AI・デジタルのニュースです。Generative AI Japanが2027年を見据えた勉強会を開催 AIエージェント時代 ...。",
+          "show": "Generative AI Japanが2027年を見据えた勉強会を開催 AIエージェント時代 ...",
+          "speaker": "shero"
+        },
+        {
+          "say": "配信元の概要では、一般社団法人Generative AI Japan（以下、GenAI）は、12月4日、「2027年、生成AIは企業・働き方・社会をどう変えるのか」と題した報道陣向け勉強会（記者レクチャー）を開催した。",
+          "show": "一般社団法人Generative AI Japan（以下、GenAI）は、12月4日、「2027年、生成AIは企業・働き方・社会をどう変えるのか」と題した報道陣向け勉強会（記者レクチャー）を開催した。",
+          "speaker": "leticia"
+        }
+      ],
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2162313.html",
+      "source": "クラウド Watch",
+      "published": "2026-12-07T07:15+09:00"
+    },
+    {
+      "source_id": "N004",
+      "label": "First Recon AI、Plug and Play Japanのアクセラレータープログラム「Winter ...",
+      "points": [
+        "First Recon AI、Plug and Play Japanのアクセラレータープログラム「Winter ...",
+        "～AI Center of Excellence領域において、日本企業の安全なAI活用を推進し、大手企業・SIerとの共創および事業展開を加速～ 企業向けAIセキュリティソリューションを提供するFirst Recon AI（ファーストリコンAI）は、Plug and Play Japan株式会 ..."
+      ],
+      "details": [
+        "First Recon AI、Plug and Play Japanのアクセラレータープログラム「Winter ...",
+        "～AI Center of Excellence領域において、日本企業の安全なAI活用を推進し、大手企業・SIerとの共創および事業展開を加速～ 企業向けAIセキュリティソリューションを提供するFirst Recon AI（ファーストリコンAI）は、Plug and Play Japan株式会 ..."
+      ],
+      "lines": [
+        {
+          "say": "AI・デジタルのニュースです。First Recon AI、Plug and Play Japanのアクセラレータープログラム「Winter ...。",
+          "show": "First Recon AI、Plug and Play Japanのアクセラレータープログラム「Winter ...",
+          "speaker": "shero"
+        },
+        {
+          "say": "配信元の概要では、～AI Center of Excellence領域において、日本企業の安全なAI活用を推進し、大手企業・SIerとの共創および事業展開を加速～ 企業向けAIセキュリティソリューションを提供するFirst Recon AI（ファーストリコンAI）は、Plug and Play Japan株式会 ...。",
+          "show": "～AI Center of Excellence領域において、日本企業の安全なAI活用を推進し、大手企業・SIerとの共創および事業展開を加速～ 企業向けAIセキュリティソリューションを提供するFirst Recon AI（ファーストリコンAI）は、Plug and Play Japan株式会 ...",
+          "speaker": "leticia"
+        }
+      ],
+      "url": "https://mainichi.jp/articles/20261207/pr2/00m/020/419000c",
+      "source": "毎日新聞デジタル",
+      "published": "2026-12-07T01:00+09:00"
+    },
+    {
+      "source_id": "N005",
+      "label": "「オタク特有の「記録されなかった物語」をゲームという形で残し ...",
+      "points": [
+        "「オタク特有の「記録されなかった物語」をゲームという形で残し ...",
+        "気になる新作インディーゲームの開発者にインタビューする本企画。今回は、KiwiSaurus開発、PC/Mac向けに10月16日にリリースされたオタクライフアドベンチャー『破滅のオタク』開発者へのミニインタビューをお届けします。"
+      ],
+      "details": [
+        "「オタク特有の「記録されなかった物語」をゲームという形で残し ...",
+        "気になる新作インディーゲームの開発者にインタビューする本企画。今回は、KiwiSaurus開発、PC/Mac向けに10月16日にリリースされたオタクライフアドベンチャー『破滅のオタク』開発者へのミニインタビューをお届けします。"
+      ],
+      "lines": [
+        {
+          "say": "ゲームのニュースです。「オタク特有の「記録されなかった物語」をゲームという形で残し ...。",
+          "show": "「オタク特有の「記録されなかった物語」をゲームという形で残し ...",
+          "speaker": "fille"
+        },
+        {
+          "say": "配信元の概要では、気になる新作インディーゲームの開発者にインタビューする本企画。今回は、KiwiSaurus開発、PC/Mac向けに10月16日にリリースされたオタクライフアドベンチャー『破滅のオタク』開発者へのミニインタビューをお届けします。",
+          "show": "気になる新作インディーゲームの開発者にインタビューする本企画。今回は、KiwiSaurus開発、PC/Mac向けに10月16日にリリースされたオタクライフアドベンチャー『破滅のオタク』開発者へのミニインタビューをお届けします。",
+          "speaker": "leticia"
+        }
+      ],
+      "url": "https://www.gamespark.jp/article/2026/12/06/175738.html",
+      "source": "Game*Spark",
+      "published": "2026-12-06T16:00+09:00"
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、今日のニュースでした。各話題の出典は番組ページに掲載しています。それでは、また次の放送で。",
+      "show": "今日のニュースでした。出典は番組ページに掲載しています。",
+      "speaker": "leticia"
+    }
+  ],
+  "seconds": 185.301,
+  "lines_timed": [
+    {
+      "start": 0.0,
+      "end": 8.597,
+      "show": "パルミンラジオ 2026-12-08",
+      "part": 0
+    },
+    {
+      "start": 8.597,
+      "end": 19.597,
+      "show": "工場のAIエージェントはクラウドに出ない：RockwellとNVIDIAが完全オフ ...",
+      "part": 1
+    },
+    {
+      "start": 19.597,
+      "end": 57.857,
+      "show": "Rockwell Automationは2026年12月3日、NVIDIAとの連携による産業用AIエージェントの実演を発表した。工場のデータや自社のコードを外部のクラウドへ送らず、現場の機器の上でエージェントを動かす構成である。対象はオフィスの文書作業ではなく、製造ラインを制御するプログラムの生成だ。本記事では公式発表の内容を整理する。 何が実演されたのか 中核は3つの組み合わせである。産業用AI ...",
+      "part": 1
+    },
+    {
+      "start": 57.857,
+      "end": 71.98,
+      "show": "Generative AI Japanが2027年を見据えた勉強会を開催 AIエージェント時代 ...",
+      "part": 2
+    },
+    {
+      "start": 71.98,
+      "end": 98.63,
+      "show": "一般社団法人Generative AI Japan（以下、GenAI）は、12月4日、「2027年、生成AIは企業・働き方・社会をどう変えるのか」と題した報道陣向け勉強会（記者レクチャー）を開催した。",
+      "part": 2
+    },
+    {
+      "start": 98.63,
+      "end": 114.901,
+      "show": "First Recon AI、Plug and Play Japanのアクセラレータープログラム「Winter ...",
+      "part": 3
+    },
+    {
+      "start": 114.901,
+      "end": 147.576,
+      "show": "～AI Center of Excellence領域において、日本企業の安全なAI活用を推進し、大手企業・SIerとの共創および事業展開を加速～ 企業向けAIセキュリティソリューションを提供するFirst Recon AI（ファーストリコンAI）は、Plug and Play Japan株式会 ...",
+      "part": 3
+    },
+    {
+      "start": 147.576,
+      "end": 154.397,
+      "show": "「オタク特有の「記録されなかった物語」をゲームという形で残し ...",
+      "part": 4
+    },
+    {
+      "start": 154.397,
+      "end": 175.555,
+      "show": "気になる新作インディーゲームの開発者にインタビューする本企画。今回は、KiwiSaurus開発、PC/Mac向けに10月16日にリリースされたオタクライフアドベンチャー『破滅のオタク』開発者へのミニインタビューをお届けします。",
+      "part": 4
+    },
+    {
+      "start": 175.555,
+      "end": 185.301,
+      "show": "今日のニュースでした。出典は番組ページに掲載しています。",
+      "part": 5
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": null,
+      "start": 0.0,
+      "end": 8.597
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 8.597,
+      "end": 57.857
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 57.857,
+      "end": 98.63
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 98.63,
+      "end": 147.576
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 147.576,
+      "end": 175.555
+    },
+    {
+      "kind": "closing",
+      "index": null,
+      "start": 175.555,
+      "end": 185.301
+    }
+  ],
+  "made_at": "2026-12-08T06:24:59+09:00"
+}
